@@ -1,0 +1,72 @@
+# ==========================================
+# Build Outputs & Generated Files (Maven / Gradle)
+# ==========================================
+target/
+build/
+.gradle/
+out/
+bin/
+
+# Package files
+*.jar
+*.war
+*.ear
+*.rar
+
+# ==========================================
+# Local Configuration & Sensitive Files
+# ==========================================
+# Database & Secret Keys (필요 시 주석 해제)
+# *.env
+# application-local.yml
+# application-secret.yml
+
+# ==========================================
+# IDE & Editor Specific Files
+# ==========================================
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+
+# ==========================================
+# Logs & Temporary Files
+# ==========================================
+*.log
+logs/
+*.syslog
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Wrapper Executables (선택사항)
+# ==========================================
+# 팀 프로젝트에서 Gradle/Maven Wrapper 버전 통일을 위해 
+# 보통 wrapper jar 및 script는 Git에 포함하는 것을 권장하므로 주석 처리되어 있습니다.
+# !gradle/wrapper/gradle-wrapper.jar
+# !mvn/wrapper/maven-wrapper.jar
+/.metadata/
